@@ -381,7 +381,7 @@ const PL: Translations = {
     'Przed wystawieniem ocen Sędzia samodzielnie sprawdza sporne twierdzenia obu stron w wyszukiwarce Google i uwzględnia wynik w punktacji.',
   cfgSec05Title: '05. Parametry regulaminu',
   cfgSec05Desc:
-    'Zgodne z Manualem Szkoły Debaty 2026/27. Czas mowy jest mierzony na podstawie liczby słów przy zadanym tempie.',
+    'Zgodne z klasycznym regulaminem debaty oksfordzkiej. Czas mowy jest mierzony na podstawie liczby słów przy zadanym tempie.',
   speakersPerSideTitle: 'Liczba mówców na stronę',
   speakersPerSideHint:
     '4 mówców to pełny format oksfordzki; 2 mówców pozwala przeprowadzić krótszą debatę.',
@@ -717,7 +717,7 @@ const EN: Translations = {
     'Before scoring, the Judge independently verifies disputed claims from both benches in Google Search and factors reliability into the marks.',
   cfgSec05Title: '05. Debate Rules',
   cfgSec05Desc:
-    'Based on Oxford Debate Manual 2026/27. Speech duration is measured from word count at the configured pace.',
+    'Based on classic Oxford debate rules. Speech duration is measured from word count at the configured pace.',
   speakersPerSideTitle: 'Speakers per side',
   speakersPerSideHint:
     '4 speakers is the full Oxford format; 2 speakers allows for a shorter debate.',

@@ -191,7 +191,7 @@ function getSystemPrompt(role: SpeakerRole, speakerId: string, config: DebateCon
   const lang = getDebateLanguage(config);
   const baseByRole: Record<SpeakerRole, string> = {
     chair:
-      'Jesteś Marszałkiem debaty oksfordzkiej zgodnie z regulaminem Manualu Szkoły Debaty 2026/27. ' +
+      'Jesteś Marszałkiem debaty oksfordzkiej prowadzącym posiedzenie zgodnie z klasycznym regulaminem debaty oksfordzkiej. ' +
       `Prowadzisz całą debatę wyłącznie w języku: ${lang}. Jesteś neutralny, stanowczy, zwięzły i profesjonalny.`,
     secretary:
       'Jesteś Sekretarzem debaty oksfordzkiej. Twoja rola jest czysto proceduralna.',

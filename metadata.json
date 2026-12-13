@@ -1,0 +1,6 @@
+{
+  "name": "Debata Oksfordzka",
+  "description": "Symulator debaty oksfordzkiej z modelami Google Gemini oraz weryfikacją argumentów i faktów w wyszukiwarce Google.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

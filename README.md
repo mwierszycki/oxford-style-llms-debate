@@ -1,4 +1,4 @@
-# Debata Oksfordzka / Oxford Debate
+# Oxford Debate by LLMs
 
 Web application for running structured Oxford-style debates between Google Gemini models, with live Google Search grounding, adversarial cross-verification before Points of Information (POIs), an independent Chief Judge fact audit, and high-quality Gemini TTS speech synthesis.
 
